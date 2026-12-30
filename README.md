@@ -1,5 +1,9 @@
 # Clockjaw: Wake Up
 
+[![Watch the trailer](screenshots/trailer.jpg)](https://youtu.be/gJ5Kh-NgF0U)
+
+**[Watch the trailer](https://youtu.be/gJ5Kh-NgF0U)** (1 minute)
+
 ![Clockjaw, a giant broken alarm clock with a mouth full of teeth, standing over the trees](screenshots/clockjaw.jpg)
 
 **It can't see you. It can hear you.**
